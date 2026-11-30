@@ -1,4 +1,4 @@
-// Minimal static server for the Krushi Mithra demo. Run with: node server.cjs
+// Minimal static server for the Krishi Mitra.com demo. Run with: node server.cjs
 const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -26,4 +26,4 @@ http.createServer((req, res) => {
     res.writeHead(200, { 'Content-Type': mime[path.extname(target)] || 'application/octet-stream' });
     res.end(data);
   });
-}).listen(8000, '0.0.0.0', () => console.log('Krushi Mithra available at http://localhost:8000'));
+}).listen(8000, '0.0.0.0', () => console.log('Krishi Mitra.com available at http://localhost:8000'));
